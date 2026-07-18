@@ -1,0 +1,30 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+# Virtual environments
+venv/
+.venv/
+env/
+# Environment variables
+.env
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+# Jupyter
+.ipynb_checkpoints/
+# IDE files
+.vscode/
+.idea/
+# macOS
+.DS_Store
+# Model and data artifacts
+data/
+models/
+artifacts/
+*.pkl
+*.joblib
+EOF
+Do not commit .env, passwords, API keys, private datasets, or credentials.
